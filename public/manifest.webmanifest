@@ -1,0 +1,12 @@
+{
+  "name": "ZONAI RPG — LGS Adventure",
+  "short_name": "ZONAI RPG",
+  "description": "Zonai temalı LGS görev ve ilerleme uygulaması",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1711",
+  "theme_color": "#10251b",
+  "icons": [
+    { "src": "/zonai.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
